@@ -6073,7 +6073,8 @@ msgctxt "@title:tab"
 msgid "Chart"
 msgstr "Diagramme"
 
-# #-#-#-#-#  krita.po (krita)  #-#-#-#-# Timeline laissé volontairement en anglais
+# #-#-#-#-#  krita.po (krita)  #-#-#-#-# Timeline laissé volontairement en
+# anglais
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: ui/gantt/kptganttchartdisplayoptions.ui:20
 #: ui/gantt/MilestoneGanttChartOptionsPanel.ui:20
@@ -7316,7 +7317,8 @@ msgctxt "(qtundo-format)"
 msgid "Modify main project"
 msgstr "Modifier le projet principal"
 
-# SDP pour structure de découpage du projet existe en français mais semble peu répandu, alors que le code WBS semble mieux connu
+# SDP pour structure de découpage du projet existe en français mais semble peu
+# répandu, alors que le code WBS semble mieux connu
 #: ui/kptmainprojectpanel.cpp:53
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
