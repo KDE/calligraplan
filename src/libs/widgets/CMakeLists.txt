@@ -56,10 +56,6 @@ if(GHNS)
     target_link_libraries(calligraplanwidgets PRIVATE KF6::NewStuff)
 endif ()
 
-if(X11_FOUND)
-    target_link_libraries(calligraplanwidgets PRIVATE ${X11_LIBRARIES})
-endif()
-
 set_target_properties(calligraplanwidgets PROPERTIES
     VERSION ${GENERIC_PLAN_LIB_VERSION} SOVERSION ${GENERIC_PLAN_LIB_SOVERSION}
 )
