@@ -1,23 +1,23 @@
 # Translation of calligraplanwork.po to Catalan
-# Copyright (C) 2008-2023 This_file_is_part_of_KDE
+# Copyright (C) 2008-2026 This_file_is_part_of_KDE
 # This file is distributed under the same license as the calligraplanwork package.
 #
 # SPDX-FileCopyrightText: 2008, 2010 Rafael Carreras <rcarreras@caliu.cat>
 # SPDX-FileCopyrightText: 2009-2011, 2013-2017, 2019-2020, 2022-2023 Josep M. Ferrer <txemaq@gmail.com>
-# SPDX-FileCopyrightText: 2020-2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2020-2021, 2026 Antoni Bella Pérez <antonibella5@yahoo.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligraplan\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2023-02-02 10:02+0100\n"
-"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"PO-Revision-Date: 2026-12-16 23:52+0100\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 
@@ -127,7 +127,7 @@ msgid ""
 "%1<br>Task: %2</p><p>Do you want to update the existing package with data "
 "from the new?</p>"
 msgstr ""
-"Aquest paquet de feina ja existeix al vostre magatzem del projecte.</"
+"<p>Aquest paquet de feina ja existeix al vostre magatzem del projecte.</"
 "p><p>Projecte: %1<br>Tasca: %2</p><p>Voleu actualitzar el paquet existent "
 "amb les dades del nou?</p>"
 
@@ -608,7 +608,7 @@ msgid_plural ""
 "<p>The work package <b>'%2'</b> has open documents.</p><p>Data may be lost "
 "if you continue.</p>"
 msgstr[0] ""
-"<p>El paquet de feina <b>«%2»</b> té document obert.</p><p>Les dades es "
+"<p>El paquet de feina <b>«%2»</b> té un document obert.</p><p>Les dades es "
 "poden perdre si continueu.</p>"
 msgstr[1] ""
 "<p>El paquet de feina <b>«%2»</b> té documents oberts.</p><p>Les dades es "

@@ -1,17 +1,17 @@
 # Translation of krossmoduleplan.po to Catalan
-# Copyright (C) 2008-2022 This_file_is_part_of_KDE
+# Copyright (C) 2008-2026 This_file_is_part_of_KDE
 # This file is distributed under the same license as the krossmoduleplan package.
 #
 # SPDX-FileCopyrightText: 2008, 2010 Rafael Carreras <rcarreras@caliu.cat>
 # SPDX-FileCopyrightText: 2010-2011, 2013-2016, 2020, 2022 Josep M. Ferrer <txemaq@gmail.com>
-# SPDX-FileCopyrightText: 2016, 2020 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2016, 2020, 2026 Antoni Bella Pérez <antonibella5@yahoo.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligraplan\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2022-03-21 20:04+0100\n"
-"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"PO-Revision-Date: 2026-12-16 23:54+0100\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Poedit-Language: Catalan\n"
 "X-Poedit-SourceCharset: utf-8\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: Project.cpp:362 Project.cpp:365 Project.cpp:377 Project.cpp:380
 msgctxt "(qtundo-format)"
@@ -407,7 +407,7 @@ msgstr "A ODS"
 #: scripts/scripts.rc:36
 #, kde-format
 msgid "Export data to Open Spreadsheet document"
-msgstr "Exporta les dades com a un document Open Spreadsheet"
+msgstr "Exporta les dades com a document Open Spreadsheet"
 
 #. i18n: tag collection attribute text
 #: scripts/scripts.rc:46
@@ -454,7 +454,7 @@ msgstr "Exemples per a explicar la creació de scripts amb el Plan"
 #: scripts/scripts.rc:59
 #, kde-format
 msgid "Print Project Information..."
-msgstr "Informació del projecte d'impressió..."
+msgstr "Imprimeix la informació del projecte..."
 
 #. i18n: tag script attribute comment
 #: scripts/scripts.rc:59

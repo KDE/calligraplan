@@ -10,14 +10,14 @@ msgstr ""
 "Project-Id-Version: calligraplan\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-20 00:45+0000\n"
-"PO-Revision-Date: 2026-12-03 16:12+0100\n"
-"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"PO-Revision-Date: 2026-12-16 23:50+0100\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 "X-Poedit-Language: Catalan\n"
@@ -4215,13 +4215,13 @@ msgstr "Marge negatiu"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Start Float"
-msgstr "Inici de marge"
+msgstr "Marge d'inici"
 
 #: models/kptnodeitemmodel.cpp:2359
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Finish Float"
-msgstr "Finalització de marge"
+msgstr "Marge de finalització"
 
 #: models/kptnodeitemmodel.cpp:2360
 #, kde-kuit-format
@@ -5283,7 +5283,7 @@ msgstr "Ha fallat en escriure el fitxer «manifest»"
 #: models/reportgenerator/ReportGeneratorOdt.cpp:685 odf/KoOdfReadStore.cpp:97
 #, kde-format
 msgid "No store backend"
-msgstr "Ni hi ha cap dorsal d'emmagatzematge"
+msgstr "No hi ha cap dorsal d'emmagatzematge"
 
 #: models/reportgenerator/ReportGeneratorOdt.cpp:695
 #, kde-kuit-format
@@ -7521,7 +7521,7 @@ msgstr "Elimina la tasca requerida"
 #: ui/kptpertresult.ui:90
 #, kde-format
 msgid "Total Float:"
-msgstr "Total de boies:"
+msgstr "Marge total:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, ui_header)
 #: ui/kptprintingheaderfooter.ui:16
@@ -8645,7 +8645,7 @@ msgstr "Aquesta setmana"
 #: ui/kptusedefforteditor.cpp:210
 #, kde-format
 msgid "Total effort this week"
-msgstr "Estorç total d'aquesta setmana"
+msgstr "Esforç total d'aquesta setmana"
 
 #: ui/kptusedefforteditor.cpp:397
 #, no-c-format, kde-format
