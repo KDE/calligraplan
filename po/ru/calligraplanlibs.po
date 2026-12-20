@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-20 00:45+0000\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -1409,7 +1409,7 @@ msgstr "Не удалось открыть файл для чтения (про�
 #: main/KoDocument.cpp:1672
 #, kde-format
 msgid "Could not read the beginning of the file."
-msgstr "Не удалдось прочитать заголовок файла."
+msgstr "Не удалось прочитать заголовок файла."
 
 #: main/KoDocument.cpp:1702
 #, kde-format
@@ -1832,7 +1832,7 @@ msgstr ""
 "по умолчанию, определёнными в меню <emphasis>Настройка</emphasis>.<nl/"
 ">Откроется <emphasis>диалог проекта</emphasis>, позволяющий указать особые "
 "свойства проекта, например, <resource>Название проекта</resource>, "
-"<resource>Время начала</resource> и <resource>-Время замершения</resource> "
+"<resource>Время начала</resource> и <resource>-Время завершения</resource> "
 "проекта.<nl/><link url='%1'>Подробнее...</link></para>"
 
 #: main/WelcomeView.cpp:147
@@ -3987,7 +3987,7 @@ msgstr "Эта задача не была запланирована"
 msgctxt "@info:tooltip"
 msgid "The assigned resources cannot deliver the required estimated effort"
 msgstr ""
-"Назначенные ресурсы не могут обеспечить выполнение требуего объёма работ"
+"Назначенные ресурсы не могут обеспечить выполнение требуемого объёма работ"
 
 #: models/kptnodeitemmodel.cpp:1910
 #, kde-kuit-format
@@ -4679,8 +4679,8 @@ msgstr ""
 msgctxt "(qtundo-format)"
 msgid "Set finished"
 msgstr ""
-"Установка завершенным\n"
-"установку завершенным"
+"Установка завершённым\n"
+"установку завершённым"
 
 #: models/kptnodeitemmodel.cpp:4066
 msgctxt "(qtundo-format)"
@@ -4960,7 +4960,7 @@ msgstr "Режим расписания: «Вручную». Расчёты до
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The schedule is in Auto Mode, it will be calculated automatically"
-msgstr "Режим расписания: «Автоматически». Оно будет расчитано автоматически"
+msgstr "Режим расписания: «Автоматически». Оно будет рассчитано автоматически"
 
 #: models/kptschedulemodel.cpp:436
 #, kde-kuit-format
@@ -5029,7 +5029,7 @@ msgstr "Разрешить избыточную загрузку ресурсо�
 #, kde-kuit-format
 msgctxt "@info:tooltip 1=scheduler name"
 msgid "%1 always allows overbooking of resources"
-msgstr "%1 всегда разрешает избыточную звгрузку ресурсов"
+msgstr "%1 всегда разрешает избыточную загрузку ресурсов"
 
 #: models/kptschedulemodel.cpp:571
 #, kde-kuit-format
@@ -6534,7 +6534,7 @@ msgstr "Вместить диаграмму по высоте страницы"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Fit chart to a single page"
-msgstr "Вместить диаграмму на одну сттаницу"
+msgstr "Вместить диаграмму на одну страницу"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
 #: ui/gantt/kptganttprintingoptions.ui:73
@@ -6894,8 +6894,8 @@ msgid ""
 "printing using the context menu.<nl/><link url='%1'>More...</link></para>"
 msgstr ""
 "<title>Редактор зависимости задач</title><para>Редактирование зависимостей "
-"между задачаси. Чтобы добавить зависимости, перетащите область соединения "
-"(начала или завершения) из одной залачи в область соединения другой задачи. "
+"между задачами. Чтобы добавить зависимости, перетащите область соединения "
+"(начала или завершения) из одной задачи в область соединения другой задачи. "
 "Редактировать или удалять зависимости возможно с помощью контекстного меню.</"
 "para><para>Чтобы напечатать данные редактора, воспользуйтесь контекстным "
 "меню, вызываемым правой кнопкой мыши.<nl/><link url='%1'>Подробнее...</"
@@ -7523,7 +7523,7 @@ msgstr ""
 "несколькими проектами во избежание избыточной загрузки ресурсов. Общие "
 "ресурсы должны быть указаны в отдельном файле, и пользователь должен иметь "
 "по крайней мере доступ к чтению этого файла. Также требуется иметь доступ к "
-"проектам, которые использут общие ресурсы."
+"проектам, которые используют общие ресурсы."
 
 #: ui/kptmainprojectpanel.cpp:119
 #, kde-kuit-format
@@ -8558,7 +8558,7 @@ msgstr[2] ""
 "повышение уровня %1 задач"
 msgstr[3] ""
 "Повышение уровня %1 задачи\n"
-"повышение уросня %1 задачи"
+"повышение уровня %1 задачи"
 
 #: ui/kpttaskeditor.cpp:1240
 msgctxt "(qtundo-format)"
@@ -8923,7 +8923,7 @@ msgstr ""
 "item><item>Следующий период \tЗадачи, начало которых запланировано в "
 "следующем периоде.</item></list>Период времени возможно настроить.</"
 "para><para>Этот режим просмотра поддерживает настройку и печать с помощью "
-"контекстного меню, вызвваемого правой кнопкой мыши.<nl/><link "
+"контекстного меню, вызываемого правой кнопкой мыши.<nl/><link "
 "url='%1'>Подробнее...</link></para>"
 
 #: ui/kpttaskstatusview.cpp:668
@@ -10079,7 +10079,7 @@ msgid ""
 msgstr ""
 "<title>Добавление и создание отчётов</title><para>Позволяет добавлять и "
 "создавать отчёты в файлах формата Open Document (.odf).</para><para>Чтобы "
-"создать шаблон отчёта, поспользуйтесь любым текстовым редактором Open "
+"создать шаблон отчёта, воспользуйтесь любым текстовым редактором Open "
 "Document.<nl/><link url='%1'>Подробнее...</link></para>"
 
 #: ui/reportsgenerator/ReportsGeneratorView.cpp:380
@@ -10095,7 +10095,7 @@ msgstr "Удалить отчёт"
 #: ui/reportsgenerator/ReportsGeneratorView.cpp:390
 #, kde-format
 msgid "Generate Report"
-msgstr "Сгенирировать отчёт"
+msgstr "Сгенерировать отчёт"
 
 #: ui/reportsgenerator/ReportsGeneratorView.cpp:395
 #, kde-format
@@ -10299,7 +10299,7 @@ msgid ""
 msgstr ""
 "<title>Структура распределения ресурсов</title><para>Ресурсы могут быть "
 "организованы в структуру распределения ресурсов. Она служит организационным "
-"целям и не влияет на фактическое распредление ресурсов.<nl/><link "
+"целям и не влияет на фактическое распределение ресурсов.<nl/><link "
 "url='%1'>Подробнее...</link></para>"
 
 #: ui/ResourceGroupEditor.cpp:281
@@ -10717,7 +10717,7 @@ msgstr "Этот документ будет расшифрован"
 #: widgets/KoDocumentInfoDlg.cpp:228 widgets/KoDocumentInfoDlg.cpp:324
 #, kde-format
 msgid "Do not decrypt"
-msgstr "Не расшиыфровывать"
+msgstr "Не расшифровывать"
 
 #: widgets/KoDocumentInfoDlg.cpp:230 widgets/KoDocumentInfoDlg.cpp:326
 #, kde-format
@@ -10785,7 +10785,7 @@ msgid ""
 "document now?</qt>"
 msgstr ""
 "<qt>Документ был изменён с момента его открытия. Чтобы завершить "
-"рамшифровку, документ требуется сохранить.<p>Сохранить документ?</qt>"
+"расшифровку, документ требуется сохранить.<p>Сохранить документ?</qt>"
 
 #: widgets/KoDocumentInfoDlg.cpp:398
 #, kde-format
