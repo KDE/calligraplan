@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-12-05 20:46+0300\n"
+"PO-Revision-Date: 2026-12-29 20:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: aboutdata.h:20 aboutdata.h:29
 #, kde-format
 msgid "PlanWork - Work Package handler for the Plan Project Planning Tool"
-msgstr "PlanWork - Plan Proje Planlama Aracı için Çalışma Paketi işleyici"
+msgstr "PlanWork — Plan Proje Planlama Aracı için Çalışma Paketi işleyici"
 
 #: aboutdata.h:27
 #, kde-format
@@ -166,7 +166,7 @@ msgstr "Geçerli bir çalışma paketi dosyası değil:<br>%1"
 #: part.cpp:522
 #, kde-format
 msgid "Invalid document. The document does not contain 'maindoc.xml'."
-msgstr "Geçersiz belge: Belge, 'maindoc.xml' içermiyor."
+msgstr "Geçersiz belge: Belge, “maindoc.xml” içermiyor."
 
 #: part.cpp:550
 #, kde-format
@@ -177,7 +177,7 @@ msgstr "Dosya açılamadı: %1"
 #, kde-format
 msgid "Parsing error in file '%1' at line %2, column %3<br>Error message: %4"
 msgstr ""
-"'%1' dosyasının %2. satırı, %3. sütununda ayrıştırma hatası<br>Hata iletisi: "
+"“%1” dosyasının %2. satırı, %3. sütununda ayrıştırma hatası<br>Hata iletisi: "
 "%4"
 
 #: part.cpp:583 part.cpp:634
@@ -277,12 +277,12 @@ msgstr "Tamamlandı olarak ayarla"
 #: taskworkpackagemodel.cpp:489
 msgctxt "(qtundo-format)"
 msgid "Modify remaining effort"
-msgstr "Gereken eforu değiştir"
+msgstr "Kalan Eforu Değiştir"
 
 #: taskworkpackagemodel.cpp:502
 msgctxt "(qtundo-format)"
 msgid "Modify actual effort"
-msgstr "Şu anki eforu değiştir"
+msgstr "Gerçekleşen Eforu Değiştir"
 
 #: taskworkpackagemodel.cpp:600
 #, kde-kuit-format
@@ -336,7 +336,7 @@ msgstr "Tamamlanma"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Effort"
-msgstr "Asıl Efor"
+msgstr "Gerçekleşen Efor"
 
 #: taskworkpackagemodel.cpp:613
 #, kde-kuit-format
@@ -354,7 +354,7 @@ msgstr "Planlanan Efor"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Start"
-msgstr "Asıl Başlangıç"
+msgstr "Gerçekleşen Başlangıç"
 
 #: taskworkpackagemodel.cpp:616
 #, kde-kuit-format
@@ -366,7 +366,7 @@ msgstr "Başlatıldı"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Finish"
-msgstr "Asıl Bitiş"
+msgstr "Gerçekleşen Bitiş"
 
 #: taskworkpackagemodel.cpp:618
 #, kde-kuit-format
@@ -410,7 +410,7 @@ msgid ""
 "Task: %1<nl/>Actual finish: %2<nl/>Planned finish: %3<nl/>Status: %4<nl/"
 ">Project: %5"
 msgstr ""
-"Görev: %1<nl/>Asıl bitiş: %2<nl/>Planlanan bitiş: %3<nl/>Durum: %4<nl/"
+"Görev: %1<nl/>Gerçekleşen bitiş: %2<nl/>Planlanan bitiş: %3<nl/>Durum: %4<nl/"
 ">Proje: %5"
 
 #: taskworkpackageview.cpp:646
@@ -420,8 +420,8 @@ msgid ""
 "Task: %1<nl/>Completion: %2 %<nl/>Actual start: %3<nl/>Planned: %4 - %5<nl/"
 ">Status: %6<nl/>Project: %7"
 msgstr ""
-"Göre: %1<nl/>Tamamlanma: %2 %<nl/>Asıl başlangıç: %3<nl/>Planlanan: %4 - "
-"%5<nl/>Durum: %6<nl/>Proje: %7"
+"Görev: %1<nl/>Tamamlanma: %​%2<nl/>Gerçekleşen başlangıç: %3<nl/>Planlanan: "
+"%4–%5<nl/>Durum: %6<nl/>Proje: %7"
 
 #: taskworkpackageview.cpp:667
 #, kde-kuit-format
@@ -550,7 +550,7 @@ msgstr "Dosya kaydetmek için oluşturulamadı"
 #: workpackage.cpp:308
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
-msgstr "'%1' yazılamadı. Bölüntü dolu olabilir mi?"
+msgstr "“%1” yazılamadı. Bölüntü dolu olabilir mi?"
 
 #: workpackage.cpp:334
 #, kde-format
@@ -607,10 +607,10 @@ msgid_plural ""
 "<p>The work package <b>'%2'</b> has open documents.</p><p>Data may be lost "
 "if you continue.</p>"
 msgstr[0] ""
-"<p><b>'%2'</b> çalışma paketinde açık bir belge var.</p><p>Sürdürürseniz "
+"<p><b>“%2”</b> çalışma paketinde açık bir belge var.</p><p>Sürdürürseniz "
 "veri kaybedebilirsiniz.</p>"
 msgstr[1] ""
-"<p><b>'%2'</b> çalışma paketinde açık belgeler var.</p><p>Sürdürürseniz veri "
+"<p><b>“%2”</b> çalışma paketinde açık belgeler var.</p><p>Sürdürürseniz veri "
 "kaybedebilirsiniz.</p>"
 
 #: workpackage.cpp:661
@@ -619,15 +619,15 @@ msgid ""
 "<p>The work package <b>'%1'</b> has been modified.</p><p>Do you want to save "
 "it?</p>"
 msgstr ""
-"<p><b>'%1'</b> çalışma paketi değiştirildi.</p><p>Kaydetmek istiyor musunuz?"
+"<p><b>“%1”</b> çalışma paketi değiştirildi.</p><p>Kaydetmek istiyor musunuz?"
 "</p>"
 
 #: workpackage.cpp:688
 #, kde-format
 msgid "<p>Work package <b>'%1'</b></p><p>Could not open store:</p><p>%2</p>"
-msgstr "<p>Çalışma paketi <b>'%1'</b></p><p>Depo açılamadı:</p><p>%2</p>"
+msgstr "<p>Çalışma paketi <b>“%1”</b></p><p>Depo açılamadı:</p><p>%2</p>"
 
 #: workpackage.cpp:706
 #, kde-format
 msgid "<p>Work package <b>'%1'</b></p><p>Could not extract file:</p><p>%2</p>"
-msgstr "<p>Çalışma paketi <b>'%1'</b></p><p>Dosya açılamadı:</p><p>%2</p>"
+msgstr "<p>Çalışma paketi <b>“%1”</b></p><p>Dosya açılamadı:</p><p>%2</p>"

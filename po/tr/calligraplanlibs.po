@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-20 00:45+0000\n"
-"PO-Revision-Date: 2026-12-03 16:44+0300\n"
+"PO-Revision-Date: 2026-12-29 22:42+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -230,7 +230,7 @@ msgstr "Kısıtlamalar karşılanamaz"
 #: kernel/kptglobal.cpp:32
 #, kde-format
 msgid "Effort not met"
-msgstr "Başarım karşılanmadı"
+msgstr "Efor karşılanmadı"
 
 #: kernel/kptglobal.cpp:34
 #, kde-format
@@ -264,7 +264,7 @@ msgstr "İptal edildi"
 #: ui/TasksGeneralPanel.ui:338
 #, kde-format
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: kernel/kptnode.cpp:143 models/kptpertcpmmodel.cpp:421
 #: models/kptresourceappointmentsmodel.cpp:377
@@ -416,7 +416,7 @@ msgstr "Başlatılmayı hesapla"
 #: kernel/kptproject.cpp:435 models/reportgenerator/ReportGenerator.cpp:32
 #, kde-format
 msgid "Schedule"
-msgstr "Program"
+msgstr "Zamanlama"
 
 #: kernel/kptproject.cpp:294 kernel/kptproject.cpp:406
 #, kde-format
@@ -594,7 +594,7 @@ msgstr "Efora eşleşilemedi. İstenen: %1, alınan %2 (%3)"
 #: kernel/kptresourcerequest.cpp:978
 #, kde-format
 msgid "Resource %1 available from %2 to %3"
-msgstr "%1 kaynağı, %2 ile %3 arası kullanılabilir"
+msgstr "%1 özkaynağı, %2 ile %3 arası kullanılabilir"
 
 #: kernel/kptschedule.cpp:165
 #, kde-format
@@ -638,7 +638,7 @@ msgstr "Portföy"
 #: kernel/kptschedule.cpp:1798
 #, kde-format
 msgid "Baselined"
-msgstr "Temel"
+msgstr "Taban Çizgisi Oluşturuldu"
 
 #: kernel/kpttask.cpp:1106
 #, kde-format
@@ -659,7 +659,7 @@ msgstr "%1: Kısıtlama karşılanamadı"
 #: kernel/kpttask.cpp:2306
 #, kde-format
 msgid "Resource %1 booked from %2 to %3"
-msgstr "Özkaynak %1, %2 ögesinden %3 ögesine ayrıldı"
+msgstr "%1 özkaynağı, %2 ile %3 arasında ayrıldı"
 
 #: kernel/kpttask.cpp:1280
 #, kde-format
@@ -679,7 +679,7 @@ msgstr "Geç başlangıç hesaplandı: %1"
 #: kernel/kpttask.cpp:1627
 #, kde-format
 msgid "Start schedule forward: %1 "
-msgstr "İleri zamalamayı başlat: %1 "
+msgstr "İleri zamanlamayı başlat: %1 "
 
 #: kernel/kpttask.cpp:1629
 #, kde-format
@@ -825,7 +825,7 @@ msgstr "Randevu yap: Geçersiz zaman"
 #: kernel/Resource.cpp:974
 #, kde-format
 msgid "Resource %1 has no calendar defined"
-msgstr "%1 kaynağının tanımlanan takvimi yok"
+msgstr "%1 özkaynağının tanımlanan takvimi yok"
 
 #: kernel/Resource.cpp:612
 #, kde-format
@@ -840,7 +840,7 @@ msgstr "Randevu yap: Düğüm bitiş zamanı geçerli değil"
 #: kernel/Resource.cpp:663 kernel/Resource.cpp:680
 #, kde-format
 msgid "Resource %1 not available in interval: %2 to %3"
-msgstr "%1 kaynağı şu aralıklarda kullanılamaz: %2 ile %3 arası"
+msgstr "%1 özkaynağı şu aralıklarda kullanılamaz: %2 ile %3 arası"
 
 #: kernel/WorkPackage.cpp:135
 #, kde-format
@@ -2241,7 +2241,7 @@ msgstr[1] "%1 Hesabı Sil"
 #: models/kptaccountsmodel.cpp:856
 #, kde-format
 msgid "Actual total cost: %1, planned total cost: %2"
-msgstr "Asıl toplam maliyet: %1, planlanan toplam maliyet: %2"
+msgstr "Gerçekleşen toplam maliyet: %1, planlanan toplam maliyet: %2"
 
 #: models/kptaccountsmodel.cpp:1056 models/kptresourceappointmentsmodel.cpp:753
 #, kde-format
@@ -2256,26 +2256,26 @@ msgstr "Planlanan"
 #: models/kptaccountsmodel.cpp:1058
 #, kde-format
 msgid "Actual"
-msgstr "Asıl"
+msgstr "Gerçekleşen"
 
 #: models/kptaccountsmodel.cpp:1070
 #, kde-format
 msgctxt "@title:column week-year"
 msgid "%1-%2"
-msgstr "%1-%2"
+msgstr "%1 — %2"
 
 #: models/kptaccountsmodel.cpp:1123
 #, kde-format
 msgid "The total cost for the account shown as: Actual cost [ Planned cost ]"
 msgstr ""
-"Hesap için toplam maliyet şu şekilde gösterilir: Asıl maliyet [ Planlanan "
-"maliyet ]"
+"Hesap için toplam maliyet şu şekilde gösterilir: Gerçekleşen maliyet "
+"[ Planlanan maliyet ]"
 
 #: models/kptaccountsmodel.cpp:1136
 #, kde-format
 msgctxt "@info:tooltip week-year"
 msgid "Week %1-%2"
-msgstr "Hafta %1-%2"
+msgstr "Hafta %1 — %2"
 
 #: models/kptcalendarmodel.cpp:291
 #, kde-kuit-format
@@ -2515,13 +2515,13 @@ msgstr "Zamanlama kısıtlama türü"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Constraint start time"
-msgstr "Kısıtlanmış başlama zamanı"
+msgstr "Kısıtlama başlangıç zamanı"
 
 #: models/kptcommonstrings.cpp:21
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Constraint end time"
-msgstr "Kısıtlanmış bitiş zamanı"
+msgstr "Kısıtlama bitiş zamanı"
 
 #: models/kptcommonstrings.cpp:22
 #, kde-kuit-format
@@ -2548,8 +2548,8 @@ msgid ""
 "Risk controls the PERT distribution used when calculating the actual "
 "estimate for this task"
 msgstr ""
-"PERT dağıtımının görev için gerçek tahmini hesaplarken kullandığı risk "
-"denetimi"
+"Risk, bu görevin gerçek tahminini hesaplarken kullanılan PERT dağılımını "
+"denetler"
 
 #: models/kptcommonstrings.cpp:26
 #, kde-kuit-format
@@ -2580,13 +2580,13 @@ msgstr "Görevin başlangıcında oluşan maliyet"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Account for cost incurred at shutdown of the task"
-msgstr "Görevin kapatılması sırasında oluşan maliyet için hesap"
+msgstr "Görevin kapanışı sırasında oluşan maliyet için hesap"
 
 #: models/kptcommonstrings.cpp:31
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The cost incurred at shutdown of the task"
-msgstr "Görevin kapatılmasında oluşan maliyet"
+msgstr "Görevin kapanışında oluşan maliyet"
 
 #: models/kptcommonstrings.cpp:33
 #, kde-kuit-format
@@ -2750,7 +2750,7 @@ msgstr "Planlanan efor"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual effort"
-msgstr "Asıl efor"
+msgstr "Gerçekleşen efor"
 
 #: models/kptcommonstrings.cpp:65
 #, kde-kuit-format
@@ -2768,13 +2768,13 @@ msgstr "Planlanan maliyet"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual cost"
-msgstr "Asıl maliyet"
+msgstr "Gerçekleşen maliyet"
 
 #: models/kptcommonstrings.cpp:68
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Time when task was actually started"
-msgstr "Görevin başladığı asıl zaman"
+msgstr "Görevin gerçekte başladığı zaman"
 
 #: models/kptcommonstrings.cpp:69
 #, kde-kuit-format
@@ -2786,7 +2786,7 @@ msgstr "Görev başladıysa gösterir"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Time when task was actually finished"
-msgstr "Görevin bittiği asıl zaman"
+msgstr "Görevin gerçekte bittiği zaman"
 
 #: models/kptcommonstrings.cpp:71
 #, kde-kuit-format
@@ -2863,7 +2863,7 @@ msgstr "Görev zamanlanmadı"
 #: models/kptcommonstrings.cpp:87
 #, kde-format
 msgid "An effort has been estimated, but no resource has been assigned"
-msgstr "Bir başarım tahmin edildi; ancak atanan özkaynak yok"
+msgstr "Bir efor tahmin edildi; ancak atanan özkaynak yok"
 
 #: models/kptcommonstrings.cpp:88
 #, kde-kuit-format
@@ -2887,7 +2887,7 @@ msgstr "Bir zamanlama kısıtlaması karşılanamadı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The assigned resource could not meet the estimated effort"
-msgstr "Atanan özkaynak tahmin edilen başarımı karşılayamadı"
+msgstr "Atanan özkaynak tahmin edilen eforu karşılayamadı"
 
 #: models/kptcommonstrings.cpp:92
 #, kde-kuit-format
@@ -2911,12 +2911,12 @@ msgstr "Yapılan İşin Bütçelenen Maliyeti"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual Cost of Work Performed"
-msgstr "Yapılan İşin Asıl Maliyeti"
+msgstr "Yapılan İşin Gerçekleşen Maliyeti"
 
 #: models/kptcommonstrings.cpp:97
 #, kde-format
 msgid "Schedule performance index (BCWP/BCWS)"
-msgstr "Zamanlama performansı indeksi (BCWP/BCWS)"
+msgstr "Zamanlama başarım indeksi (BCWP/BCWS)"
 
 #: models/kptcommonstrings.cpp:99
 #, kde-kuit-format
@@ -2952,7 +2952,7 @@ msgstr "Özkaynağın e-posta adresi"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The calendar defines when the resource is working"
-msgstr "Takvim, kaynağın ne zaman çalıştığını belirler"
+msgstr "Takvim, özkaynağın ne zaman çalıştığını belirler"
 
 #: models/kptcommonstrings.cpp:105
 #, kde-kuit-format
@@ -2964,7 +2964,7 @@ msgstr "Atanabilecek en çok yük"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Defines when the resource is available to the project"
-msgstr "Özkaynağın projeye ne zaman kullanılabilir olacağını tanımlar"
+msgstr "Özkaynağın proje için ne zaman kullanılabilir olduğunu tanımlar"
 
 #: models/kptcommonstrings.cpp:108
 #, kde-kuit-format
@@ -3074,7 +3074,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The distribution to be used during scheduling"
-msgstr "Zamanlama sırasında kullanılacak dağıtım"
+msgstr "Zamanlama sırasında kullanılacak dağılım"
 
 #: models/kptcommonstrings.cpp:135
 #, kde-kuit-format
@@ -3086,9 +3086,9 @@ msgid ""
 "on the entered optimistic- (O), pessimistic-(P) and most likely (M) "
 "estimate. The formula used for this is (O + 4 * M + P) / 6.</para>"
 msgstr ""
-"<para>Zamanlama sırasında kullanılacak dağıtım</para><para>Dağıtım 'None' "
-"ise görev tahmini, zamanlama sırasında olduğu gibi kullanılır.</"
-"para><para>Dağıtım 'PERT' ise, tahmin, girilen iyimser- (O), kötümser-(P) ve "
+"<para>Zamanlama sırasında kullanılacak dağıtım</para><para>Dağıtım “Yok” ise "
+"görev tahmini, zamanlama sırasında olduğu gibi kullanılır.</"
+"para><para>Dağıtım “PERT” ise tahmin, girilen iyimser- (O), kötümser-(P) ve "
 "muhtemel (M) tahmine dayalı hesaplanır. Bunun için kullanılan formul (O + 4 "
 "* M + P) / 6.</para>"
 
@@ -3136,7 +3136,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "The scheduler used for calculating the project schedule"
-msgstr "Proje planını hesaplamak için kullanılan zamanlayıcı"
+msgstr "Proje zamanlamasını hesaplamak için kullanılan zamanlayıcı"
 
 #: models/kptcommonstrings.cpp:154
 #, kde-kuit-format
@@ -3149,7 +3149,7 @@ msgid ""
 "project scheduler.</para>"
 msgstr ""
 "<para>Proje zamanlamasını hesaplamada kullanılan zamanlayıcı.</"
-"para><para>Varsayılan dahili zamanlayıcı Ağ Zamanlayıcısıdır.</"
+"para><para>Varsayılan dâhilî zamanlayıcı Ağ Zamanlayıcısıdır.</"
 "para><para>Mevcut kullanılabilir olan diğer zamanlayıcılar sisteminizde "
 "libRCPS kurulu ise RCPS'dir. RCPS genetik tabanlı özkaynak kısıtlamalı proje "
 "zamanlayıcısıdır.</para>"
@@ -3339,61 +3339,61 @@ msgstr "AA.gg"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Cost based Budgeted Cost of Work Scheduled"
-msgstr "Zamanlanmış İşin Maliyet Tabanlı Bütçelenen Maliyeti"
+msgstr "Zamanlanan İşin Maliyete Dayalı Bütçelenen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:251
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Cost based Budgeted Cost of Work Performed"
-msgstr "Yapılan İşin Maliyet Tabanlı Bütçelenen Maliyeti"
+msgstr "Yapılan İşin Maliyete Dayalı Bütçelenen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:252
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Cost based Actual Cost of Work Performed"
-msgstr "Yapılan İşin Asıl Maliyet Tabanlı Maliyeti"
+msgstr "Yapılan İşin Maliyete Dayalı Gerçekleşen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:253
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Effort based Budgeted Cost of Work Scheduled"
-msgstr "Zamanlanmış İşin Efora Dayanan Bütçelenen Maliyeti"
+msgstr "Zamanlanan İşin Efora Dayalı Bütçelenen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:254
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Effort based Budgeted Cost of Work Performed"
-msgstr "Yapılan İşin Efora Dayanan Bütçelenen Maliyeti"
+msgstr "Yapılan İşin Efora Dayalı Bütçelenen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:255
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Effort based Actual Cost of Work Performed"
-msgstr "Yapılan İşin Asıl Efora Dayanan Maliyeti"
+msgstr "Yapılan İşin Efora Dayalı Gerçekleşen Maliyeti"
 
 #: models/kptnodechartmodel.cpp:256
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Cost based Schedule Performance Index (BCWP/BCWS)"
-msgstr "Maliyet tabanlı Zamanlama Başarım İndeksi (BCWP/BCWS)"
+msgstr "Maliyete Dayalı Zamanlama Başarım İndeksi (BCWP/BCWS)"
 
 #: models/kptnodechartmodel.cpp:257
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Cost based Cost Performance Index (BCWP/ACWS)"
-msgstr "Maliyet tabanlı Maliyet Başarım İndeksi (BCWP/ACWS)"
+msgstr "Maliyete Dayalı Maliyet Başarım İndeksi (BCWP/ACWS)"
 
 #: models/kptnodechartmodel.cpp:258
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Effort based Schedule Performance Index (BCWP/BCWS)"
-msgstr "Çabaya Dayanan Zamanlama Başarım İndeksi (BCWP/BCWS)"
+msgstr "Efora Dayalı Zamanlama Başarım İndeksi (BCWP/BCWS)"
 
 #: models/kptnodechartmodel.cpp:259
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Effort based Cost Performance Index (BCWP/ACWS)"
-msgstr "Çabaya Dayanan Maliyet Başarım İndeksi (BCWP/ACWS)"
+msgstr "Efora Dayalı Maliyet Başarım İndeksi (BCWP/ACWS)"
 
 #: models/kptnodechartmodel.cpp:512 models/kptnodeitemmodel.cpp:2397
 #: models/reportgenerator/ReportGenerator.cpp:33
@@ -3535,25 +3535,25 @@ msgstr "Uygulanabilir değil, kısıtlama Sabit Aralıklı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Estimated effort: %1"
-msgstr "Tahmini başarım: %1"
+msgstr "Tahminî efor: %1"
 
 #: models/kptnodeitemmodel.cpp:500
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Estimated duration: %1"
-msgstr "Tahmini süre: %1"
+msgstr "Tahminî süre: %1"
 
 #: models/kptnodeitemmodel.cpp:504
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Estimated effort: %1<nl/>Expected effort: %2"
-msgstr "Tahmini başarım: %1<nl/>Beklenen efor: %2"
+msgstr "Tahminî efor: %1<nl/>Beklenen efor: %2"
 
 #: models/kptnodeitemmodel.cpp:507
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Estimated duration: %1<nl/>Expected duration: %2"
-msgstr "Tahmini süre: %1<nl/>Beklenen süre: %2"
+msgstr "Tahminî süre: %1<nl/>Beklenen süre: %2"
 
 #: models/kptnodeitemmodel.cpp:554
 #, kde-kuit-format
@@ -3607,13 +3607,13 @@ msgstr "Görev başlatma maliyeti için hesap"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Account for task shutdown cost: %1"
-msgstr "Görev kapatma maliyeti için hesap: %1"
+msgstr "Görev kapanış maliyeti için hesap: %1"
 
 #: models/kptnodeitemmodel.cpp:773
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Account for task shutdown cost"
-msgstr "Görev kapatma maliyeti için hesap"
+msgstr "Görev kapanış maliyeti için hesap"
 
 #: models/kptnodeitemmodel.cpp:819
 #, kde-kuit-format
@@ -3829,7 +3829,7 @@ msgstr "Başlatılmadı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual start: %1"
-msgstr "Asıl Başlangıç Zamanı: %1"
+msgstr "Gerçekleşen başlangıç zamanı: %1"
 
 #: models/kptnodeitemmodel.cpp:1501
 #, kde-kuit-format
@@ -3847,7 +3847,7 @@ msgstr "Görev başlatılmadı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual finish: %1"
-msgstr "Asıl Bitiş Zamanı:%1"
+msgstr "Gerçekleşen bitiş zamanı: %1"
 
 #: models/kptnodeitemmodel.cpp:1552
 #, kde-kuit-format
@@ -3871,13 +3871,13 @@ msgstr "%1 tarihine kadar planlanan efor: %2"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual effort used up to %1: %2"
-msgstr "%1 tarihine kadar kullanılan gerçek efor: %2"
+msgstr "%1 tarihine kadar kullanılan gerçekleşen efor: %2"
 
 #: models/kptnodeitemmodel.cpp:1612
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Remaining effort: %1"
-msgstr "Gereken efor: %1"
+msgstr "Kalan efor: %1"
 
 #: models/kptnodeitemmodel.cpp:1639
 #, kde-kuit-format
@@ -3889,7 +3889,7 @@ msgstr "%1 tarihine kadar planlanan maliyet: %2"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual cost until %1: %2"
-msgstr "%1 tarihine kadar gerçek maliyet: %2"
+msgstr "%1 tarihine kadar gerçekleşen maliyet: %2"
 
 #: models/kptnodeitemmodel.cpp:1712
 #, kde-kuit-format
@@ -3953,32 +3953,32 @@ msgstr "Görev düzeyi: %1"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Budgeted Cost of Work Scheduled at %1: %2"
-msgstr "%1 Tarihinde Zamanlanan İşin Bütçelenen Maliyeti: %2"
+msgstr "%1 tarihinde zamanlanan işin bütçelenen maliyeti: %2"
 
 #: models/kptnodeitemmodel.cpp:1987
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Budgeted Cost of Work Performed at %1: %2"
-msgstr "%1 Tarihinde Yapılan İşin Bütçelenen Maliyeti: %2"
+msgstr "%1 tarihinde yapılan işin bütçelenen maliyeti: %2"
 
 #: models/kptnodeitemmodel.cpp:2003
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Actual Cost of Work Performed at %1: %2"
-msgstr "%1 Tarihinde Yapılan İşin Gerçek Maliyeti: %2"
+msgstr "%1 tarihinde yapılan işin gerçekleşen maliyeti: %2"
 
 #: models/kptnodeitemmodel.cpp:2019
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Schedule Performance Index at %1: %2"
-msgstr "%1 Tarihindeki Başarım İndeksini Zamanla: %2"
+msgstr "%1 tarihindeki zamanlama başarım indeksi: %2"
 
 #: models/kptnodeitemmodel.cpp:2089 models/kptnodeitemmodel.cpp:2124
 #: models/kptnodeitemmodel.cpp:2153
 #, kde-kuit-format
 msgctxt "Not available"
 msgid "NA"
-msgstr "Kullanılabilir Değil"
+msgstr "Yok"
 
 #: models/kptnodeitemmodel.cpp:2101
 #, kde-kuit-format
@@ -4086,7 +4086,7 @@ msgstr "Kısıtlama Bitişi"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Running Account"
-msgstr "Süren Hesap"
+msgstr "İşletim Hesabı"
 
 #: models/kptnodeitemmodel.cpp:2336
 #, kde-kuit-format
@@ -4104,13 +4104,13 @@ msgstr "Başlangıç Maliyeti"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Shutdown Account"
-msgstr "Hesabı Kapat"
+msgstr "Kapanış Hesabı"
 
 #: models/kptnodeitemmodel.cpp:2339
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Shutdown Cost"
-msgstr "Kapatma Maliyeti"
+msgstr "Kapanış Maliyeti"
 
 #: models/kptnodeitemmodel.cpp:2340
 #, kde-kuit-format
@@ -4128,7 +4128,7 @@ msgstr "Beklenen"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Variance (Est)"
-msgstr "Sapma (Tahmini)"
+msgstr "Değişkenlik (Tahmin)"
 
 #: models/kptnodeitemmodel.cpp:2345
 #, kde-kuit-format
@@ -4158,25 +4158,25 @@ msgstr "Bitiş Zamanı"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Early Start"
-msgstr "Erken Başlat"
+msgstr "Erken Başlangıç"
 
 #: models/kptnodeitemmodel.cpp:2352
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Early Finish"
-msgstr "Erken Bitir"
+msgstr "Erken Bitiş"
 
 #: models/kptnodeitemmodel.cpp:2353
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Late Start"
-msgstr "Geç Başlat"
+msgstr "Geç Başlangıç"
 
 #: models/kptnodeitemmodel.cpp:2354
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Late Finish"
-msgstr "Geç Bitir"
+msgstr "Geç Bitiş"
 
 #: models/kptnodeitemmodel.cpp:2355
 #, kde-kuit-format
@@ -4260,7 +4260,7 @@ msgstr "Planlanan Efor"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Effort"
-msgstr "Asıl Başarım"
+msgstr "Gerçekleşen Efor"
 
 #: models/kptnodeitemmodel.cpp:2374
 #, kde-kuit-format
@@ -4278,13 +4278,13 @@ msgstr "Planlanan Maliyet"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Cost"
-msgstr "Asıl Maliyet"
+msgstr "Gerçekleşen Maliyet"
 
 #: models/kptnodeitemmodel.cpp:2377
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Start"
-msgstr "Asıl Başlama Zamanı"
+msgstr "Gerçekleşen Başlangıç"
 
 #: models/kptnodeitemmodel.cpp:2378
 #, kde-kuit-format
@@ -4296,7 +4296,7 @@ msgstr "Başladı"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Actual Finish"
-msgstr "Asıl Bitiş Zamanı"
+msgstr "Gerçekleşen Bitiş"
 
 #: models/kptnodeitemmodel.cpp:2380
 #, kde-kuit-format
@@ -4326,7 +4326,7 @@ msgstr "Zamanlanmamış"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Assignment Missing"
-msgstr "Atama Kayıp"
+msgstr "Atama Eksik"
 
 #: models/kptnodeitemmodel.cpp:2387
 #, kde-kuit-format
@@ -4350,7 +4350,7 @@ msgstr "Kısıtlama Hatası"
 #, kde-kuit-format
 msgctxt "@title:column"
 msgid "Effort Not Met"
-msgstr "Başarım Karşılanmadı"
+msgstr "Efor Karşılanmadı"
 
 #: models/kptnodeitemmodel.cpp:2391
 #, kde-kuit-format
@@ -4500,7 +4500,7 @@ msgstr "Önceliği değiştir"
 #: models/kptnodeitemmodel.cpp:3012
 msgctxt "(qtundo-format)"
 msgid "Modify running account"
-msgstr "Süren hesabı değiştir"
+msgstr "İşletim hesabını değiştir"
 
 #: models/kptnodeitemmodel.cpp:3034
 msgctxt "(qtundo-format)"
@@ -4515,32 +4515,32 @@ msgstr "Başlangıç maliyetini değiştir"
 #: models/kptnodeitemmodel.cpp:3071
 msgctxt "(qtundo-format)"
 msgid "Modify shutdown account"
-msgstr "Kapatma hesabını değiştir"
+msgstr "Kapanış hesabını değiştir"
 
 #: models/kptnodeitemmodel.cpp:3088
 msgctxt "(qtundo-format)"
 msgid "Modify shutdown cost"
-msgstr "Kapatma maliyetini değiştir"
+msgstr "Kapanış maliyetini değiştir"
 
 #: models/kptnodeitemmodel.cpp:3113 models/kpttaskstatusmodel.cpp:447
 msgctxt "(qtundo-format)"
 msgid "Modify remaining effort"
-msgstr "Gereken çabayı değiştir"
+msgstr "Kalan eforu değiştir"
 
 #: models/kptnodeitemmodel.cpp:3125 models/kpttaskstatusmodel.cpp:460
 msgctxt "(qtundo-format)"
 msgid "Modify actual effort"
-msgstr "Geçerli eforu değiştir"
+msgstr "Gerçekleşen eforu değiştir"
 
 #: models/kptnodeitemmodel.cpp:3138 models/kpttaskstatusmodel.cpp:474
 msgctxt "(qtundo-format)"
 msgid "Modify actual start time"
-msgstr "Gerçek başlangıç zamanını değiştir"
+msgstr "Gerçekleşen başlangıç zamanını değiştir"
 
 #: models/kptnodeitemmodel.cpp:3167 models/kpttaskstatusmodel.cpp:502
 msgctxt "(qtundo-format)"
 msgid "Modify actual finish time"
-msgstr "Gerçek bitiş zamanını değiştir"
+msgstr "Gerçekleşen bitiş zamanını değiştir"
 
 #: models/kptnodeitemmodel.cpp:3638
 msgctxt "(qtundo-format)"
@@ -4923,7 +4923,7 @@ msgstr "PERT"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Use PERT distribution to calculate expected estimate for the tasks"
-msgstr "Görevler için beklenen tahmini hesaplamak için PERT dağıtımı kullan"
+msgstr "Görevler için beklenen tahmini hesaplamak için PERT dağılımı kullan"
 
 #: models/kptschedulemodel.cpp:617
 #, kde-kuit-format
@@ -4935,7 +4935,7 @@ msgstr "Doğrudan görevin beklenen tahminini kullan"
 #, kde-kuit-format
 msgctxt "@label:listbox"
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: models/kptschedulemodel.cpp:619
 #, kde-kuit-format
@@ -4946,7 +4946,7 @@ msgstr "PERT"
 #: models/kptschedulemodel.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Modify scheduling distribution"
-msgstr "Zamanlama dağıtımını değiştir"
+msgstr "Zamanlama dağılımını değiştir"
 
 #: models/kptschedulemodel.cpp:668
 #, kde-kuit-format
@@ -5047,7 +5047,7 @@ msgstr "Zamanlayıcıyı değiştir"
 #, kde-format
 msgctxt "Scheduling granularity not supported"
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: models/kptschedulemodel.cpp:882
 #, kde-kuit-format
@@ -5156,7 +5156,7 @@ msgstr "Sonraki Periyot"
 #: models/kpttaskstatusmodel.cpp:53
 #, kde-format
 msgid "Tasks that are scheduled to start next period"
-msgstr "Önümüzdeki periyotta başlatılması planlanan görevler"
+msgstr "Sonraki dönemde başlatılması zamanlanan görevler"
 
 #: models/kptworkpackagemodel.cpp:70
 #, kde-format
@@ -5407,27 +5407,27 @@ msgstr "Özkaynak takvimini değiştir"
 #: models/ResourceItemModel.cpp:508
 msgctxt "(qtundo-format)"
 msgid "Modify resource available units"
-msgstr "Kullanılabilir özkaynakları değiştir"
+msgstr "Özkaynağın kullanılabilir birimlerini değiştir"
 
 #: models/ResourceItemModel.cpp:521
 msgctxt "(qtundo-format)"
 msgid "Modify resource available from"
-msgstr "Özkaynak kullanılabilir yeri değiştir"
+msgstr "Özkaynağın kullanılabilirlik başlangıcını değiştir"
 
 #: models/ResourceItemModel.cpp:534
 msgctxt "(qtundo-format)"
 msgid "Modify resource available until"
-msgstr "Özaynağın kullanılabilir olma süresini değiştir"
+msgstr "Özkaynağın kullanılabilirlik bitişini değiştir"
 
 #: models/ResourceItemModel.cpp:547
 msgctxt "(qtundo-format)"
 msgid "Modify resource normal rate"
-msgstr "Özkaynak normal oranını değiştir"
+msgstr "Özkaynağın normal ücretini değiştir"
 
 #: models/ResourceItemModel.cpp:560
 msgctxt "(qtundo-format)"
 msgid "Modify resource overtime rate"
-msgstr "Özkaynak fazla mesai oranını değiştir"
+msgstr "Özkaynağın fazla mesai ücretini değiştir"
 
 #: models/ResourceItemModel.cpp:582
 msgctxt "(qtundo-format)"
@@ -5574,17 +5574,17 @@ msgstr "Sınır (%)"
 #: models/ResourceModel.cpp:425
 #, kde-format
 msgid "Available From"
-msgstr "Şurada Kullanılabilir"
+msgstr "Kullanılabilirlik Başlangıcı"
 
 #: models/ResourceModel.cpp:426
 #, kde-format
 msgid "Available Until"
-msgstr "Şu Zamana Kadar Kullanılabilir"
+msgstr "Kullanılabilirlik Bitişi"
 
 #: models/ResourceModel.cpp:427
 #, kde-format
 msgid "Normal Rate"
-msgstr "Normal Oran"
+msgstr "Normal Ücret"
 
 #: models/ResourceModel.cpp:428
 #, kde-format
@@ -6234,7 +6234,7 @@ msgstr "Zaman kısıtlamaları"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Name: %1<nl/>Actual finish: %2<nl/>Planned finish: %3<nl/>Status: %4"
-msgstr "Ad: %1<nl/>Asıl bitiş: %2<nl/>Tahmini bitiş: %3<nl/>Durum: %4"
+msgstr "Ad: %1<nl/>Gerçekleşen bitiş: %2<nl/>Tahminî bitiş: %3<nl/>Durum: %4"
 
 #: ui/gantt/kptganttitemdelegate.cpp:91
 #, kde-kuit-format
@@ -6243,8 +6243,8 @@ msgid ""
 "Name: %1<nl/>Completion: %2 %<nl/>Actual start: %3<nl/>Planned: %4 - %5<nl/"
 ">Status: %6"
 msgstr ""
-"Ad: %1<nl/>Tamamlanma: %2 %<nl/>Asıl başlangıç: %3<nl/>Planlanan: %4 - %5<nl/"
-">Durum: %6"
+"Ad: %1<nl/>Tamamlanma: %​%2<nl/>Gerçekleşen başlangıç: %3<nl/>Planlanan: %4–"
+"%5<nl/>Durum: %6"
 
 #: ui/gantt/kptganttitemdelegate.cpp:114 ui/gantt/kptganttitemdelegate.cpp:132
 #, kde-kuit-format
@@ -6253,14 +6253,14 @@ msgid ""
 "Name: %1<nl/>Planned: %2 - %3<nl/>Status: %4<nl/>Constraint type: %5<nl/"
 ">Constraint time: %6<nl/>Negative float: %7 h"
 msgstr ""
-"Ad: %1<nl/>Planlanan: %2 - %3<nl/>Durum: %4<nl/>Kısıtlama türü: %5<nl/"
-">Kısıtlama zamanı: %6<nl/>Negatif kayma: %7 h"
+"Ad: %1<nl/>Planlanan: %2–%3<nl/>Durum: %4<nl/>Kısıtlama türü: %5<nl/"
+">Kısıtlama zamanı: %6<nl/>Negatif kayma: %7 sa"
 
 #: ui/gantt/kptganttitemdelegate.cpp:149
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Name: %1<nl/>Planned: %2 - %3<nl/>Status: %4<nl/>Scheduling: %5"
-msgstr "Ad: %1<nl/>Planlanan: %2 - %3<nl/>Durum: %4<nl/>Zamanlama: %5"
+msgstr "Ad: %1<nl/>Planlanan: %2–%3<nl/>Durum: %4<nl/>Zamanlama: %5"
 
 #: ui/gantt/kptganttitemdelegate.cpp:168 ui/gantt/kptganttitemdelegate.cpp:185
 #, kde-kuit-format
@@ -6270,26 +6270,26 @@ msgid ""
 ">Constraint time: %5<nl/>Negative float: %6 h"
 msgstr ""
 "Ad: %1<nl/>Planlanan: %2<nl/>Durum: %3<nl/>Kısıtlama türü: %4<nl/>Kısıtlama "
-"zamanı: %5<nl/>Negatif kayma: %6 s"
+"zamanı: %5<nl/>Negatif kayma: %6 sa"
 
 #: ui/gantt/kptganttitemdelegate.cpp:201
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Name: %1<nl/>Planned: %2<nl/>Status: %3<nl/>Scheduling: %4"
-msgstr "Ad: %1<nl/>Planlanan: %2 - %3<nl/>Durum: %4<nl/>Zamanlama: %4"
+msgstr "Ad: %1<nl/>Planlanan: %2–%3<nl/>Durum: %4<nl/>Zamanlama: %4"
 
 #: ui/gantt/kptganttitemdelegate.cpp:214
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Name: %1<nl/>Planned: %2 - %3"
-msgstr "Ad: %1<nl/>Planlanan: %2 - %3"
+msgstr "Ad: %1<nl/>Planlanan: %2–%3"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: ui/gantt/kptganttprintingoptions.ui:17
 #, kde-format
 msgctxt "@title:group"
 msgid "Headers"
-msgstr "Üst Bilgi"
+msgstr "Üst Bilgiler"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ui_printRowLabels)
 #: ui/gantt/kptganttprintingoptions.ui:23
@@ -6483,19 +6483,19 @@ msgstr "Birikimli"
 #: ui/kptaccountsviewconfigurepanelbase.ui:70
 #, kde-format
 msgid "Actual cost"
-msgstr "Asıl masraf"
+msgstr "Gerçekleşen maliyet"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ui_showBox)
 #: ui/kptaccountsviewconfigurepanelbase.ui:75
 #, kde-format
 msgid "Planned cost"
-msgstr "Planlanan değer"
+msgstr "Planlanan maliyet"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ui_showBox)
 #: ui/kptaccountsviewconfigurepanelbase.ui:80
 #, kde-format
 msgid "Actual and planned"
-msgstr "Asıl ve planlanan"
+msgstr "Gerçekleşen ve planlanan"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ui_showBox)
 #: ui/kptaccountsviewconfigurepanelbase.ui:85
@@ -6968,7 +6968,7 @@ msgstr "Çizelge"
 #: ui/ResourceAppointmentsGanttView.cpp:145
 #, kde-format
 msgid "Gantt Chart Settings"
-msgstr "Gnatt Çizelgesi Ayarları"
+msgstr "Gantt Çizelgesi Ayarları"
 
 #: ui/kptganttview.cpp:256
 #, kde-kuit-format
@@ -7049,8 +7049,7 @@ msgstr "Bitmiş Görevleri Göster"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shows tasks and milestones that has been finished during this period."
-msgstr ""
-"Bu periyot çevresinde bitirilmiş görevleri veya dönüm noktalarını gösterir."
+msgstr "Bu dönemde bitirilmiş görevleri ve dönüm noktalarını gösterir."
 
 #: ui/kptganttview.cpp:387
 #, kde-format
@@ -7719,19 +7718,19 @@ msgstr ""
 "alt zamanlamaları olmayan bir üst düzey zamanlama olmalıdır.</note></"
 "para><para>Bir zamanlamanın alt zamanlamaları olabilir. Bir alt zamanlama, "
 "henüz tamamlanmayan görevleri yeniden zamanlamak için projenin ilerlemesini "
-"kullanabilir. O zaman, yeniden zamanlama, örneğin görevler için asıl "
+"kullanabilir. O zaman, yeniden zamanlama, örneğin görevler için gerçekleşen "
 "başlangıç ve kalan eforu kullanacaktır.<nl/><link url='%1'>Daha Fazla...</"
 "link></para>"
 
 #: ui/kptscheduleeditor.cpp:301
 #, kde-format
 msgid "Add Schedule"
-msgstr "Program Ekle"
+msgstr "Zamanlama Ekle"
 
 #: ui/kptscheduleeditor.cpp:306
 #, kde-format
 msgid "Add Sub-schedule"
-msgstr "Alt Program Ekle"
+msgstr "Alt Zamanlama Ekle"
 
 #: ui/kptscheduleeditor.cpp:316
 #, kde-format
@@ -7753,7 +7752,7 @@ msgstr "Ayır"
 #, kde-format
 msgctxt "@action"
 msgid "Claim Schedule"
-msgstr "Programı İste"
+msgstr "Zamanlamayı İste"
 
 #: ui/kptscheduleeditor.cpp:365
 #, kde-format
@@ -7833,7 +7832,7 @@ msgstr "Zamanlamayı taşı: %1"
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Claim schedule %1"
-msgstr "Programı iste: %1"
+msgstr "Zamanlamayı iste: %1"
 
 #: ui/kptscheduleeditor.cpp:553
 #, kde-kuit-format
@@ -7870,12 +7869,12 @@ msgstr "Zamanlama aralığı:"
 #: ui/kptstandardworktimedialog.cpp:73
 #, kde-format
 msgid "Estimate Conversions"
-msgstr "Tahmini Dönüşüm"
+msgstr "Tahmin Dönüşümleri"
 
 #: ui/kptstandardworktimedialog.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Modify Estimate Conversions"
-msgstr "Tahmin Çevrimlerini Değiştir"
+msgstr "Tahmin Dönüşümlerini Değiştir"
 
 #: ui/kptsummarytaskdialog.cpp:26
 #, kde-format
@@ -7977,13 +7976,13 @@ msgstr "Başlangıç"
 #: ui/kpttaskcostpanelbase.ui:78 ui/kpttaskcostpanelbase.ui:148
 #, kde-format
 msgid "Cost:"
-msgstr "Değer:"
+msgstr "Maliyet:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shutdownGroup)
 #: ui/kpttaskcostpanelbase.ui:142
 #, kde-format
 msgid "Shutdown"
-msgstr "Kapat"
+msgstr "Kapanış"
 
 #: ui/kpttaskdescriptiondialog.cpp:40
 msgctxt "(qtundo-format)"
@@ -8023,7 +8022,7 @@ msgstr "&Genel"
 #: ui/kpttaskdialog.cpp:43 ui/TasksEditDialog.cpp:40
 #, kde-format
 msgid "&Resources"
-msgstr "&Kaynaklar"
+msgstr "Ö&zkaynaklar"
 
 #: ui/kpttaskdialog.cpp:47
 #, kde-format
@@ -8312,7 +8311,7 @@ msgid ""
 "For duration based estimation, the assigned resources do not affect the "
 "fixed duration of the task, but only the costs."
 msgstr ""
-"Zamanlama Yapılandırması. Bu ayarlar görevin asıl zamanlamasını etkiler.\n"
+"Zamanlama Yapılandırması. Bu ayarlar görevin gerçek zamanlamasını etkiler.\n"
 "\n"
 "Tahmin efor ya da süre tabanlı olabilir. Efor tabanlıysa son süre göreve "
 "atanan özkaynaklara bağlı olacaktır. Süre tabanlı tahminde, atanan "
@@ -8369,8 +8368,8 @@ msgid ""
 "Risk controls the PERT distribution used when calculating the actual "
 "estimate for this task."
 msgstr ""
-"PERT dağıtımının bu görev için asıl tahmini hesaplarken kullandığı risk "
-"denetimi."
+"Risk, bu görevin gerçek tahminini hesaplarken kullanılan PERT dağılımını "
+"denetler."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel3_2_3)
 #. i18n: ectx: property (whatsThis), widget (KComboBox, risk)
@@ -8385,11 +8384,11 @@ msgid ""
 "<b>High risk</b> means that the estimate will be slightly pessimistic "
 "compared to Low risk.</p>"
 msgstr ""
-"<p>PERT dağıtımının görev için asıl tahmini hesaplarken kullandığı risk "
-"denetimi.\n"
-"<b>Hiçbiri</b> beklenen tahminin olduğu gibi kullanıldığı anlamına gelir.\n"
-"<b>Düşük risk</b> normal dağıtım kullanıldığı anlamına gelir.\n"
-"<b>Yüksek risk</b> tahminin düşük riske göre biraz daha kötümser olduğu "
+"<p>Risk, görevin gerçek tahminini hesaplarken kullanılan PERT dağılımını "
+"denetler.\n"
+"<b>Yok</b>, beklenen tahminin olduğu gibi kullanıldığı anlamına gelir.\n"
+"<b>Düşük risk</b>, normal dağıtım kullanıldığı anlamına gelir.\n"
+"<b>Yüksek risk</b>, tahminin düşük riske göre biraz daha kötümser olduğu "
 "anlamına gelir.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3_2_3)
@@ -8631,7 +8630,7 @@ msgstr "Kullanılan Efor"
 #: ui/kptusedefforteditor.cpp:399
 #, kde-format
 msgid "Remaining Effort"
-msgstr "Gereken Efor"
+msgstr "Kalan Efor"
 
 #: ui/kptusedefforteditor.cpp:400
 #, kde-format
@@ -8743,7 +8742,7 @@ msgstr "Görünümü Yapılandır..."
 #: ui/kptviewbase.cpp:2704
 #, kde-format
 msgid "Unsplit View"
-msgstr "Görünümü Bölme"
+msgstr "Görünümü Birleştir"
 
 #: ui/kptviewbase.cpp:2707
 #, kde-format
@@ -8853,7 +8852,7 @@ msgstr "Kullanılan Efor"
 #, kde-kuit-format
 msgctxt "@title"
 msgid "Remaining Effort"
-msgstr "Gereken Efor"
+msgstr "Kalan Efor"
 
 #: ui/kptworkpackagemergedialog.cpp:59
 #, kde-kuit-format
@@ -8953,13 +8952,13 @@ msgid ""
 "The package owner '%1' is not a resource in this project. You must handle "
 "this manually."
 msgstr ""
-"Paket sahibi '%1', bu projede bir özkaynak edğil. Bunu elle işlemelisiniz."
+"Paket sahibi “%1”, bu projede bir özkaynak değil. Bunu elle işlemelisiniz."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/kptworkpackagemergepanel.ui:70
 #, kde-format
 msgid "Generated:"
-msgstr "Oluşturma:"
+msgstr "Üretme:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/kptworkpackagemergepanel.ui:77
@@ -9857,7 +9856,7 @@ msgstr "Baş harfler:"
 #: ui/resourcedialogbase.ui:143
 #, kde-format
 msgid "Choose resource from address book"
-msgstr "Adres defterinizden bir kişi seçin"
+msgstr "Adres defterinden özkaynak seçin"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel7)
 #: ui/resourcedialogbase.ui:172
@@ -9924,7 +9923,7 @@ msgstr "Saatlik ücret:"
 #: ui/resourcedialogbase.ui:463
 #, kde-format
 msgid "Overtime rate:"
-msgstr "Zaman aşımı ücreti:"
+msgstr "Fazla mesai ücreti:"
 
 #: ui/ResourceGroupEditor.cpp:142
 #, kde-kuit-format

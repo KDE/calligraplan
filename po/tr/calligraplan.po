@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-12-05 20:45+0300\n"
+"PO-Revision-Date: 2026-12-29 20:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: calligraplan.rc:4 calligraplan_shell.rc:4
@@ -287,7 +287,7 @@ msgstr "Başlangıç kısıtlama zamanının nasıl kullanılacağını tanımla
 #: calligraplansettings.kcfg:201
 #, kde-format
 msgid "Constraint start date and time"
-msgstr "Başlangıç tarihini/zamanını kısıtla"
+msgstr "Kısıtlama başlangıç tarihi ve zamanı"
 
 #. i18n: ectx: label, entry (EndTimeUsage), group (Task defaults)
 #: calligraplansettings.kcfg:204
@@ -299,7 +299,7 @@ msgstr "Bitiş kısıtlama zamanının nasıl kullanılacağını tanımlar"
 #: calligraplansettings.kcfg:213
 #, kde-format
 msgid "Constraint end date and time"
-msgstr "Bitiş tarihini/zamanını kısıtla"
+msgstr "Kısıtlama bitiş tarihi ve zamanı"
 
 #. i18n: ectx: label, entry (EstimateType), group (Task defaults)
 #: calligraplansettings.kcfg:217
@@ -455,7 +455,7 @@ msgstr "Yeni iş paketlerini otomatik olarak denetle"
 #: calligraplansettings.kcfg:337
 #, kde-format
 msgid "Directory where Plan retrieves work packages from project members"
-msgstr "Plan'ın, proje üyelerinden alacağı iş paketleri dizini"
+msgstr "Plan’ın, proje üyelerinden alacağı iş paketleri dizini"
 
 #. i18n: ectx: label, entry (DeleteFile), group (Work Package)
 #: calligraplansettings.kcfg:340
@@ -473,13 +473,13 @@ msgstr "Ayarlanmışsa Plan, okunduktan sonra dosyayı kaydedecektir"
 #: calligraplansettings.kcfg:346
 #, kde-format
 msgid "Directory where Plan saves work packages when the package has been read"
-msgstr "Plan'ın, paketler okunduktan sonra iş paketlerini kaydedeceği dizin"
+msgstr "Plan’ın, paketler okunduktan sonra iş paketlerini kaydedeceği dizin"
 
 #. i18n: ectx: label, entry (PublishUrl), group (Work Package)
 #: calligraplansettings.kcfg:349
 #, kde-format
 msgid "Directory where Plan publishes work packages"
-msgstr "Plan'ın, iş paketlerini yayımlayacağı dizin"
+msgstr "Plan’ın, iş paketlerini yayımlayacağı dizin"
 
 #. i18n: ectx: label, entry (MinimumDurationUnit), group (Miscellaneous)
 #: calligraplansettings.kcfg:355
@@ -556,7 +556,7 @@ msgstr "Proje Varsayılanları"
 #: config/ConfigDialog.cpp:37 kptview.cpp:638
 #, kde-format
 msgid "Work & Vacation"
-msgstr "İş ve Tatil"
+msgstr "Çalışma ve Tatil"
 
 #: config/ConfigDialog.cpp:38
 #, kde-format
@@ -622,7 +622,7 @@ msgstr "Genel"
 #: config/ConfigProjectPanel.ui:44
 #, kde-format
 msgid "Browse..."
-msgstr "Göz At..."
+msgstr "Göz At…"
 
 #. i18n: ectx: property (text), widget (QLabel, srflabel)
 #: config/ConfigProjectPanel.ui:57
@@ -717,7 +717,7 @@ msgstr ""
 "takvimler üretilirken kullanılan değerler.</p><p><span style=\" font-style:"
 "italic;\">Hafta</span> takvimi, <span style=\" font-style:italic;\">Çalışma "
 "haftası</span>'nda tanımlı değerleri kullanır.</p><p><span style=\" font-"
-"style:italic;\">Hafta</span> takvumu, <span style=\" font-style:italic;"
+"style:italic;\">Hafta</span> takvimi, <span style=\" font-style:italic;"
 "\">Her zaman</span> veya <span style=\" font-style:italic;\">Hiç yoksa</"
 "span> oluşturulabilir. İkinci seçim daha yaygındır; çünkü genelde "
 "takvimleriniz şablonların veya paylaşılan özkaynakların bir parçası olarak "
@@ -787,7 +787,7 @@ msgstr "Çalışma günüyse im koy"
 #: config/ConfigWorkVacationPanel.ui:266
 #, kde-format
 msgid "Estimate Conversions"
-msgstr "Dönüşümleri Tahmin Et"
+msgstr "Tahmin Dönüşümleri"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, groupBox)
 #: config/ConfigWorkVacationPanel.ui:273
@@ -802,8 +802,8 @@ msgstr ""
 "Bu değerler, tahmininiz saat türünden değilse kullanılır.\n"
 "Diyelim ki bir günde 8 saat var. Bir görevin 3 gün süreceğini tahmin "
 "ediyorsanız bu, görev zamanlanırken 24 saate çevrilir. Görevi tamamlamak "
-"için gereken asıl zaman elbette bu göreve atanan kişinin (veya kişilerin) "
-"uygunluğuna bağlıdır."
+"için gereken gerçekleşen zaman elbette bu göreve atanan kişinin (veya "
+"kişilerin) uygunluğuna bağlıdır."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: config/ConfigWorkVacationPanel.ui:282
@@ -1016,7 +1016,7 @@ msgstr "Tahmin türü:"
 #: config/kptconfigtaskpanelbase.ui:208
 #, kde-format
 msgid "Constraint Start time usage:"
-msgstr "Kısıtlanmış başlama zamanı kullanımı:"
+msgstr "Kısıtlama başlangıç zamanı kullanımı:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PessimisticRatio)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_OptimisticRatio)
@@ -1029,7 +1029,7 @@ msgstr "%"
 #: config/kptconfigtaskpanelbase.ui:257
 #, kde-format
 msgid "Constraint End time usage:"
-msgstr "Kısıtlanmış bitiş zamanı kullanımı:"
+msgstr "Kısıtlama bitiş zamanı kullanımı:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3_8)
 #: config/kptconfigtaskpanelbase.ui:279
@@ -1041,7 +1041,7 @@ msgstr "Beklenen tahmin:"
 #: config/kptconfigtaskpanelbase.ui:301
 #, kde-format
 msgid "Constraint start time:"
-msgstr "Kısıtlanmış başlama zamanı:"
+msgstr "Kısıtlama başlangıç zamanı:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
 #: config/kptconfigtaskpanelbase.ui:356
@@ -1089,7 +1089,7 @@ msgstr "Sabit Aralık"
 #: config/kptconfigtaskpanelbase.ui:400
 #, kde-format
 msgid "Constraint end time:"
-msgstr "Kısıtlanmış bitiş zamanı:"
+msgstr "Kısıtlama bitiş zamanı:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, chooseLeader)
 #: config/kptconfigtaskpanelbase.ui:458
@@ -1107,7 +1107,7 @@ msgstr "Adres defterinizden bir kişi ekleyin."
 #: config/kptconfigtaskpanelbase.ui:464
 #, kde-format
 msgid "Choose..."
-msgstr "Seç..."
+msgstr "Seç…"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: config/kptconfigtaskpanelbase.ui:482
@@ -1245,10 +1245,10 @@ msgid ""
 "Syntax version: %1\n"
 "Opening it in this version of Plan may lose some information."
 msgstr ""
-"Bu belge, KPlato'nun, Plan'ın yükleyebileceği daha yeni sürümüyle "
+"Bu belge, KPlato’nun, Plan’ın yükleyebileceği daha yeni sürümüyle "
 "oluşturulmuş.\n"
 "Söz dizimi sürümü: %1\n"
-"Bu dosyayı Plan'un bu sürümüyle açmak, bazı bilgileri kaybetmeye neden "
+"Bu dosyayı Plan’ın bu sürümüyle açmak, bazı bilgileri kaybetmeye neden "
 "olabilir."
 
 #: KPlatoXmlLoader.cpp:70 KPlatoXmlLoader.cpp:112 kptmaindocument.cpp:375
@@ -1264,9 +1264,9 @@ msgid ""
 "version: %1)\n"
 "Opening it in this version of PlanWork will lose some information."
 msgstr ""
-"Bu belge, KPlatoWork'ün daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
+"Bu belge, KPlatoWork’ün daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
 "oluşturulmuş\n"
-"Bu belgeyi PlanWork'ün bu sürümü ile açmak, bazı bilgileri kaybedilmesine "
+"Bu belgeyi PlanWork’ün bu sürümü ile açmak, bazı bilgileri kaybedilmesine "
 "neden olacak."
 
 #: kptaboutdata.h:24
@@ -1328,7 +1328,7 @@ msgstr "Ağ Zamanlayıcı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Built-in network (PERT) based scheduler"
-msgstr "Dahili ağ (PERT) tabanlı zamanlayıcı"
+msgstr "Dâhilî ağ (PERT) tabanlı zamanlayıcı"
 
 #: kptbuiltinschedulerplugin.cpp:46
 #, kde-kuit-format
@@ -1427,9 +1427,9 @@ msgid ""
 "This document was created with a newer version of Plan (syntax version: %1)\n"
 "Opening it in this version of Plan will lose some information."
 msgstr ""
-"Bu belge, Plan'ın daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
+"Bu belge, Plan’ın daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
 "oluşturulmuş\n"
-"Bu belgeyi Plan'ın bu sürümü ile açmak, bazı bilgileri kaybetmesine neden "
+"Bu belgeyi Plan’ın bu sürümü ile açmak, bazı bilgileri kaybetmesine neden "
 "olacak."
 
 #: kptmaindocument.cpp:459
@@ -1456,12 +1456,12 @@ msgstr "Kaydetme için workpackage dosyası oluşturulamadı: %1"
 #: kptmaindocument.cpp:565
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
-msgstr "'%1' yazılamadı. Bölüntü dolu olabilir mi?"
+msgstr "“%1” yazılamadı. Bölüntü dolu olabilir mi?"
 
 #: kptmaindocument.cpp:592
 #, kde-format
 msgid "Saving..."
-msgstr "Kaydediliyor..."
+msgstr "Kaydediliyor…"
 
 #: kptmaindocument.cpp:686
 #, kde-format
@@ -1475,9 +1475,9 @@ msgid ""
 "%1)\n"
 "Opening it in this version of PlanWork will lose some information."
 msgstr ""
-"Bu belge, PlanWork'ün daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
+"Bu belge, PlanWork’ün daha yeni bir sürümü (söz dizimi sürümü: %1) ile "
 "oluşturulmuş\n"
-"Bu belgeyi PlanWork'ün bu sürümü ile açmak, bazı bilgileri kaybetmesine "
+"Bu belgeyi PlanWork’ün bu sürümü ile açmak, bazı bilgileri kaybetmesine "
 "neden olacak."
 
 #: kptmaindocument.cpp:1113 kptmaindocument.cpp:1334
@@ -1541,22 +1541,22 @@ msgstr "Taban"
 #: kptpart.cpp:95
 #, kde-format
 msgid "Configure Plan..."
-msgstr "Plan'ı Yapılandır..."
+msgstr "Plan’ı Yapılandır…"
 
 #: kptschedulesdocker.cpp:26
 #, kde-format
 msgid "Schedule Selector"
-msgstr "Program Seçicisi"
+msgstr "Zamanlama Seçicisi"
 
 #: kptview.cpp:186
 #, kde-format
 msgid "Create Project Template..."
-msgstr "Proje Şablonu Oluştur..."
+msgstr "Proje Şablonu Oluştur…"
 
 #: kptview.cpp:190
 #, kde-format
 msgid "Create New Project..."
-msgstr "Yeni Proje Oluştur..."
+msgstr "Yeni Proje Oluştur…"
 
 #: kptview.cpp:202
 #, kde-format
@@ -1566,32 +1566,32 @@ msgstr "Seçiciyi Göster"
 #: kptview.cpp:209 kptview.cpp:250
 #, kde-format
 msgid "Edit..."
-msgstr "Düzenle..."
+msgstr "Düzenle…"
 
 #: kptview.cpp:213
 #, kde-format
 msgid "Define Estimate Conversions..."
-msgstr "Tahmini Dönüşümleri Tanımla..."
+msgstr "Tahmin Dönüşümlerini Tanımla…"
 
 #: kptview.cpp:217
 #, kde-format
 msgid "Define WBS Pattern..."
-msgstr "WBS Deseni Tanımla..."
+msgstr "WBS Deseni Tanımla…"
 
 #: kptview.cpp:221
 #, kde-format
 msgid "Define Currency..."
-msgstr "Para Birimi Tanımla..."
+msgstr "Para Birimi Tanımla…"
 
 #: kptview.cpp:225
 #, kde-format
 msgid "Edit Description..."
-msgstr "Açıklamayı Düzenle..."
+msgstr "Açıklamayı Düzenle…"
 
 #: kptview.cpp:230
 #, kde-format
 msgid "Insert Project File..."
-msgstr "Proje Dosyası Ekle..."
+msgstr "Proje Dosyası Ekle…"
 
 #: kptview.cpp:234
 #, kde-format
@@ -1601,17 +1601,17 @@ msgstr "Paylaşılan Özkaynakları Güncelle"
 #: kptview.cpp:239
 #, kde-format
 msgid "Open Report Definition File..."
-msgstr "Rapor Tanım Dosyası Aç..."
+msgstr "Rapor Tanım Dosyası Aç…"
 
 #: kptview.cpp:244
 #, kde-format
 msgid "Create Report Template..."
-msgstr "Rapor Şablonu Oluştur..."
+msgstr "Rapor Şablonu Oluştur…"
 
 #: kptview.cpp:260
 #, kde-format
 msgid "Work Packages..."
-msgstr "İş Paketleri..."
+msgstr "İş Paketleri…"
 
 #: kptview.cpp:261
 #, kde-format
@@ -1732,7 +1732,7 @@ msgstr "Bağımlılıklar (Liste)"
 #: kptview.cpp:660 kptview.cpp:662
 #, kde-format
 msgid "Schedules"
-msgstr "Programlar"
+msgstr "Zamanlamalar"
 
 #: kptview.cpp:663
 #, kde-kuit-format
@@ -1798,7 +1798,7 @@ msgstr "Gantt çizelgesini görüntüle"
 #: kptview.cpp:680
 #, kde-format
 msgid "Milestone Gantt"
-msgstr "Gantt Dönüm Noktası"
+msgstr "Dönüm Noktası Gantt"
 
 #: kptview.cpp:681
 #, kde-kuit-format
@@ -1848,7 +1848,7 @@ msgstr "Maliyet Dökümü"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "View planned and actual cost"
-msgstr "Planlanan ve gerçek maliyeti görüntüle"
+msgstr "Planlanan ve gerçekleşen maliyeti görüntüle"
 
 #: kptview.cpp:695 kptviewlistdialog.cpp:111
 #, kde-format
@@ -1908,7 +1908,7 @@ msgstr "Raporlar"
 #: kptview.cpp:1481
 #, kde-format
 msgid "The file '%1' already exists, do you want to overwrite it?"
-msgstr "'%1' dosyası hâlihazırda var, üzerine yazmak istiyor musunuz?"
+msgstr "“%1” dosyası hâlihazırda var, üzerine yazmak istiyor musunuz?"
 
 #: kptview.cpp:1482
 #, kde-format
@@ -2017,13 +2017,13 @@ msgid ""
 "rename or edit tool tip for categories or views</item><item>Insert "
 "categories and views</item></list><nl/><link url='%1'>More...</link></para>"
 msgstr ""
-"<title>Görünüm Seçici</title><para>Bu, görünümlerin ve düzenleyicilerin "
+"<title>Görünüm Seçicisi</title><para>Bu, görünümlerin ve düzenleyicilerin "
 "listesidir.</para><para>Listeyi, bağlam menüsünü kullanarak "
 "yapılandırabilirsiniz:<list><item>Kategorileri veya görünümleri yeniden "
 "adlandır</item><item>Yapılandır. Kategoriler veya görünümler için araç "
 "ipuçlarını taşı, kaldır, yeniden adlandır veya düzenle</"
 "item><item>Kategoriler veya görünümler ekle</item></list><nl/><link "
-"url='%1'>Daha Fazla...</link></para>"
+"url='%1'>Daha Fazla…</link></para>"
 
 #: kptviewlist.cpp:357
 #, kde-kuit-format
@@ -2033,10 +2033,10 @@ msgid ""
 "displaying schedule dependent data.<nl/><note>Unscheduled tasks are only "
 "shown in editors.</note><nl/><link url='%1'>More...</link></para>"
 msgstr ""
-"<title>Zamanlama Seçici</title><para>Zamanlamaya bağlı veriyi görüntülerken "
-"kullanılacak zamanlamayı seçer.<nl/><note>Zamanlanmayan görevler yalnızca "
-"düzenleyicilerde gösterilirler.</note><nl/><link url='%1'>Daha Fazla...</"
-"link></para>"
+"<title>Zamanlama Seçicisi</title><para>Zamanlamaya bağlı veriyi "
+"görüntülerken kullanılacak zamanlamayı seçer.<nl/><note>Zamanlanmayan "
+"görevler yalnızca düzenleyicilerde gösterilirler.</note><nl/><link "
+"url='%1'>Daha Fazla…</link></para>"
 
 #: kptviewlist.cpp:606
 #, kde-format
@@ -2053,7 +2053,7 @@ msgstr "Yeniden Adlandır"
 #, kde-kuit-format
 msgctxt "@action:inmenu configure view"
 msgid "Configure..."
-msgstr "Yapılandır..."
+msgstr "Yapılandır…"
 
 #: kptviewlist.cpp:747
 #, kde-kuit-format
@@ -2071,7 +2071,7 @@ msgstr "Yeniden Adlandır"
 #, kde-kuit-format
 msgctxt "@action:inmenu configure view category"
 msgid "Configure..."
-msgstr "Yapılandır..."
+msgstr "Yapılandır…"
 
 #: kptviewlist.cpp:764
 #, kde-kuit-format
@@ -2083,7 +2083,7 @@ msgstr "Kaldır"
 #, kde-kuit-format
 msgctxt "@action:inmenu Insert View"
 msgid "Insert..."
-msgstr "Ekle..."
+msgstr "Ekle…"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, categoryLabel)
 #: kptviewlistaddview.ui:17 kptviewlisteditview.ui:20
@@ -2173,7 +2173,7 @@ msgstr "Görev Düzenleyicisi"
 #: kptviewlistdialog.cpp:96
 #, kde-format
 msgid "Work & Vacation Editor"
-msgstr "Çalışma Zamanı ve Boş Zaman Düzenleyicisi"
+msgstr "Çalışma ve Tatil Düzenleyicisi"
 
 #: kptviewlistdialog.cpp:97
 #, kde-format
@@ -2193,7 +2193,7 @@ msgstr "Bağımlılık Düzenleyicisi (Liste)"
 #: kptviewlistdialog.cpp:100
 #, kde-format
 msgid "Schedule Handler"
-msgstr "Program İşleyici"
+msgstr "Zamanlama İşleyici"
 
 #: kptviewlistdialog.cpp:102
 #, kde-format
@@ -2223,9 +2223,9 @@ msgid ""
 "category in the view selector.<nl/>You can edit the category name to create "
 "a new category."
 msgstr ""
-"<title>Görünümün kategorisi</title><nl/>Görünüm, görünüm seçici içindeki bu "
-"kategoriye yerleştirilmiştir.<nl/>Yeni bir kategori oluşturmak için kategori "
-"adını düzenleyebilirsiniz."
+"<title>Görünümün kategorisi</title><nl/>Görünüm, görünüm seçicisi içindeki "
+"bu kategoriye yerleştirilmiştir.<nl/>Yeni bir kategori oluşturmak için "
+"kategori adını düzenleyebilirsiniz."
 
 #: kptviewlistdialog.cpp:193 kptviewlistdialog.cpp:412
 #: kptviewlistdialog.cpp:503 kptviewlistdialog.cpp:632
@@ -2269,13 +2269,13 @@ msgstr "Rapor Ekle"
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "View Selector [modified]"
-msgstr "Seçiciyi Göster [değiştirilmiş]"
+msgstr "Görünüm Seçicisi [değiştirildi]"
 
 #: kptviewlistdocker.cpp:62
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "View Selector"
-msgstr "Seçiciyi Göster"
+msgstr "Görünüm Seçicisi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, statistics)
 #: kptviewlistdocker.ui:22
@@ -2329,7 +2329,7 @@ msgstr "0"
 #: kptviewlistdocker.ui:73
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (text), widget (QCheckBox, footEndNotes)
 #: kptviewlistdocker.ui:84
@@ -2398,7 +2398,7 @@ msgstr ""
 "<list><item><emphasis>Kaldır:</emphasis> Ögeyi sizin projenizden de kaldırır."
 "</item><item><emphasis>Dönüştür:</emphasis> Ögeyi, yerel bir zamana "
 "dönüştürür.</item><item><emphasis>Tut:</emphasis> Ögeyi, paylaşılan bir öge "
-"olarak tutmanıza izin verir.</item></list><nl/><link url='%1'>Daha Fazla...</"
+"olarak tutmanıza izin verir.</item></list><nl/><link url='%1'>Daha Fazla…</"
 "link></para>"
 
 #: SharedResourcesDialog.cpp:248

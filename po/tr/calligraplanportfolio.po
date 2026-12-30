@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: calligraplan\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-12-05 20:46+0300\n"
+"PO-Revision-Date: 2026-12-29 20:44+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: AboutData.h:21
 #, kde-format
@@ -645,7 +645,7 @@ msgstr "Proje adı"
 #: ProjectsModel.cpp:151
 #, kde-format
 msgid "Target Start"
-msgstr "Heder Başlangıcı"
+msgstr "Hedef Başlangıcı"
 
 #: ProjectsModel.cpp:154
 #, kde-format
@@ -674,13 +674,13 @@ msgstr "Proje açıklaması"
 #: SchedulingModel.cpp:29
 #, kde-format
 msgid "Schedule"
-msgstr "Program"
+msgstr "Zamanlama"
 
 #: ProjectsModel.cpp:190
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select schedule"
-msgstr "Program seç"
+msgstr "Zamanlama seç"
 
 #: ProjectsModel.cpp:231
 #, kde-kuit-format
@@ -690,7 +690,7 @@ msgid ""
 "para><para><list><item>Target start:\t%2</item><item>Target finish:\t%3</"
 "item></list></para>"
 msgstr ""
-"<title>Proje: %1</title><para>Program: Zamanlanmadı</"
+"<title>Proje: %1</title><para>Zamanlama: Zamanlanmadı</"
 "para><para><list><item>Hedef başlangıcı:\t%2</item><item>Hedef bitişi:\t%3</"
 "item></list></para>"
 
@@ -702,7 +702,7 @@ msgid ""
 "para><para><list><item>Target start:\t%2</item><item>Target finish:\t%3</"
 "item></list></para>"
 msgstr ""
-"<title>Proje: %1</title><para>Program: %4 Zamanlanmadı</"
+"<title>Proje: %1</title><para>Zamanlama: %4 Zamanlanmadı</"
 "para><para><list><item>Hedef başlangıcı:\t%2</item><item>Hedef bitişi:\t%3</"
 "item></list></para>"
 
@@ -714,9 +714,10 @@ msgid ""
 "start:\t%2</item><item>Planned finish:\t%3</item><item>Target start:\t%4</"
 "item><item>Target finish:\t%5</item></list></para>"
 msgstr ""
-"<title>Proje: %1</title><para>Program: %6</para><para><list><item>Planlanan "
-"başlangıç:\t%2</item><item>Planlanan bitiş:\t%3</item><item>Hedef başlangıcı:"
-"\t%4</item><item>Hedef bitişi:\t%5</item></list></para>"
+"<title>Proje: %1</title><para>Zamanlama: %6</"
+"para><para><list><item>Planlanan başlangıç:\t%2</item><item>Planlanan bitiş:"
+"\t%3</item><item>Hedef başlangıcı:\t%4</item><item>Hedef bitişi:\t%5</item></"
+"list></para>"
 
 #: ProjectsModel.cpp:292 ProjectsModel.cpp:313 ProjectsModel.cpp:346
 #, kde-format
@@ -728,19 +729,19 @@ msgstr "Zamanlanmadı"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Schedule: %1 is not scheduled"
-msgstr "Program: %1 zamanlanmadı"
+msgstr "Zamanlama: %1 zamanlanmadı"
 
 #: ProjectsModel.cpp:297
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Schedule %1: Scheduled to start: %1"
-msgstr "%1 Programı: Başlatılmaya zamanlandı: %1"
+msgstr "Zamanlama %1: Zamanlanan başlangıç: %1"
 
 #: ProjectsModel.cpp:318
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Schedule %1: Scheduled to finish: %1"
-msgstr "%1 Programı: Bitirilmeye zamanlandı: %1"
+msgstr "Zamanlama %1: Zamanlanan bitiş: %1"
 
 #: ProjectsModel.cpp:337
 #, kde-format
@@ -752,7 +753,7 @@ msgstr "Planın sahibi Portföy'dür"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Schedule is baselined"
-msgstr "Program ana hattı çıkarılmış"
+msgstr "Zamanlamanın taban çizgisi oluşturuldu"
 
 #: ProjectsModel.cpp:343
 #, kde-format
@@ -818,7 +819,7 @@ msgstr "Proje"
 #, kde-format
 msgctxt "@title:column"
 msgid "Schedule"
-msgstr "Program"
+msgstr "Zamanlama"
 
 #: ScheduleManagerInfoDialog.cpp:22
 #, kde-format
@@ -959,7 +960,7 @@ msgstr "Başlatıldı"
 #: SchedulingModel.cpp:198
 #, kde-format
 msgid "Baselined"
-msgstr "Ana hattı çıkarıldı"
+msgstr "Taban Çizgisi Oluşturuldu"
 
 #: SchedulingModel.cpp:200
 #, kde-format
