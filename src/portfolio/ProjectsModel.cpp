@@ -294,7 +294,7 @@ QVariant ProjectsModel::data(const QModelIndex &idx, int role) const
                     if (!sm->isScheduled()) {
                         return i18nc("@info:tooltip", "Schedule: %1 is not scheduled", sm->name());
                     }
-                    return i18nc("@info:tooltip", "Schedule %1: Scheduled to start: %1", sm->scheduledStartTime().toString());
+                    return i18nc("@info:tooltip", "Schedule %1: Scheduled to start: %2", sm->name(), sm->scheduledStartTime().toString());
                 }
             }
             break;
@@ -315,7 +315,7 @@ QVariant ProjectsModel::data(const QModelIndex &idx, int role) const
                     if (!sm->isScheduled()) {
                         return i18nc("@info:tooltip", "Schedule: %1 is not scheduled", sm->name());
                     }
-                    return i18nc("@info:tooltip", "Schedule %1: Scheduled to finish: %1", sm->scheduledEndTime().toString());
+                    return i18nc("@info:tooltip", "Schedule %1: Scheduled to finish: %2", sm->name(), sm->scheduledEndTime().toString());
                 }
             }
         }
